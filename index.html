@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+	<title>خاص مع 20%</title>
+	<script src="https://cdn.tailwindcss.com"></script>
+	<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;900&display=swap" rel="stylesheet">
+	<style>
+		body {
+			/* Set the background color for dark glassmorphism effect */
+			background-color: #f8f8f8;
+			font-family: 'Cairo', sans-serif;
+		}
+		.dark {
+			background-color: #222;
+			color: #fff;
+		}
+	</style>
+</head>
+<body class="dark">
+	<!-- Sticky Navbar -->
+	<nav>
+		<div class="fixed top-0 w-full py-4 bg-transparent text-white text-lg font-bold">
+			<!-- Custom Logo Placeholder -->
+			<div class="container mx-auto px-4 text-center text-lg font-bold">
+				<span class="mr-2" style="font-size: 18px;">خاص مع 20%</span>
+				<img src="https://source.unsplash.com/featured/?خاص مع 20%"
+					style="height: 34px; margin: 0; object-fit: contain;"
+				>
+			</div>
+		</div>
+	</nav>
+	<!-- Hero Section -->
+	<section class="container mx-auto px-4 py-16 bg-white dark:bg-gray-700">
+		<div class="text-6xl font-bold text-center mb-4 text-gray-600 dark:text-gray-300">
+			<span class="mr-2">مخطط</span>
+			<span class="text-orange-600">خاص مع 20%</span>
+		</div>
+		<div class="text-4xl font-light text-center mb-8 text-gray-600 dark:text-gray-300">
+			<span>مخطط خاص لتحقيق أقصى استفادة</span>
+		</div>
+		<button class="px-6 py-2 mt-8 text-lg text-white bg-orange-600 rounded hover:bg-orange-700 focus:outline-none focus:ring focus:ring-gray-300"
+			onmouseover="this.style.filter='brightness(1.1)'"
+			onmouseout="this.style.filter=''"
+		>
+			<i class="text-2xl far fa-play mr-2"></i>
+			<span>ابدأ الآن</span>
+		</button>
+	</section>
+	<!-- Services Grid -->
+	<section class="container mx-auto px-4 py-16">
+		<div class="text-3xl font-bold text-center mb-8 text-gray-600 dark:text-gray-300">
+			<span>من خدماتنا</span>
+		</div>
+		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+			<div class="bg-white dark:bg-gray-700 shadow-md rounded-lg p-8 text-center hover:scale-105 transition-transform duration-300">
+				<img src="https://source.unsplash.com/featured/?icons"
+					class="h-16 w-16 rounded-full border-2 border-gray-200 dark:border-gray-800 mx-auto my-6"
+				>
+				<div class="text-lg font-bold text-gray-600 dark:text-gray-300">
+					<span>خدمة 1</span>
+				</div>
+				<p class="text-gray-600 dark:text-gray-300 mb-4 text-lg">معلومات عن الخدمة</p>
+			</div>
+			<div class="bg-white dark:bg-gray-700 shadow-md rounded-lg p-8 text-center hover:scale-105 transition-transform duration-300">
+				<img src="https://source.unsplash.com/featured/?icons"
+					class="h-16 w-16 rounded-full border-2 border-gray-200 dark:border-gray-800 mx-auto my-6"
+				>
+				<div class="text-lg font-bold text-gray-600 dark:text-gray-300">
+					<span>خدمة 2</span>
+				</div>
+				<p class="text-gray-600 dark:text-gray-300 mb-4 text-lg">معلومات عن الخدمة</p>
+			</div>
+			<div class="bg-white dark:bg-gray-700 shadow-md rounded-lg p-8 text-center hover:scale-105 transition-transform duration-300">
+				<img src="https://source.unsplash.com/featured/?icons"
+					class="h-16 w-16 rounded-full border-2 border-gray-200 dark:border-gray-800 mx-auto my-6"
+				>
+				<div class="text-lg font-bold text-gray-600 dark:text-gray-300">
+					<span>خدمة 3</span>
+				</div>
+				<p class="text-gray-600 dark:text-gray-300 mb-4 text-lg">معلومات عن الخدمة</p>
+			</div>
+		</div>
+	</section>
+	<!-- WhatsApp CTA -->
+	<button class="fixed bottom-4 right-4 h-10 w-10 flex justify-center items-center border border-white bg-green-500 rounded-full hover:bg-green-700 focus:outline-none focus:ring focus:ring-gray-300"
+	>
+		<i class="text-2xl fab fa-whatsapp text-white"></i>
+	</button>
+	<button class="fixed bottom-4 right-4 h-10 w-10 flex justify-center items-center border border-white bg-white rounded-full hover:bg-gray-200 focus:outline-none focus:ring focus:ring-gray-300 mr-2"
+		target="_blank"
+		href="https://wa.me/your-phone-number"
+	>
+		<span class="text-lg">تواصل معنا</span>
+	</button>
+	<!-- Contact Section -->
+	<section class="container mx-auto px-4 py-16">
+		<div class="text-3xl font-bold text-center mb-8 text-gray-600 dark:text-gray-300">
+			<span>اتصل بنا</span>
+		</div>
+		<form class="w-full max-w-md mx-auto">
+			<div class="flex flex-wrap -mx-3 mb-4">
+				<div class="w-full md:w-1/2 px-3 mb-6 md:mb-0">
+					<input class="appearance-none block w-full bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300 rounded py-3 px-4 text-base leading-tight focus:outline-none focus:ring"
+						id="first-name" name="first-name" type="text" placeholder="الإسم"
+					>
+				</div>
+				<div class="w-full md:w-1/2 px-3 mb-6 md:mb-0">
+					<input class="appearance-none block w-full bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300 rounded py-3 px-4 text-base leading-tight focus:outline-none focus:ring"
+						id="email" name="email" type="email" placeholder="الإيميل"
+					>
+				</div>
+			</div>
+			<div class="form-comment">
+				<textarea class="appearance-none block w-full bg-white dark:bg-gray-700 border border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300 rounded py-3 px-4 text-base leading-tight focus:outline-none focus:ring"
+					id="message" name="message" placeholder="ركن التعبير"
+				>
+				</textarea>
+			</div>
+			<div class="button">
+				<button class="flex-shrink-0 text-lg text-white bg-orange-600 rounded hover:bg-orange-700 focus:outline-none focus:ring focus:ring-gray-300"
+					type="submit"
+				>
+					<span>إرسال الراية</span>
+				</button>
+			</div>
+		</form>
+	</section>
+	<!-- Footer -->
+	<footer class="py-4 text-white bg-gray-800 text-center">
+		<div class="container mx-auto px-4">
+			<span>صُنع بذكاء بواسطة براندو</span>
+		</div>
+	</footer>
+</body>
+</html>
